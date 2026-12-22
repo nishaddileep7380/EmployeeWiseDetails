@@ -1,0 +1,133 @@
+@{
+    ViewBag.Title = "EmployeeWiseDetails";
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Employee Details (Test)</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: #333;
+            background: url('@Url.Content("~/Content/images/banner-photo.jpg")') #e79bee;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #fff;
+            min-height: 97px;
+        }
+
+        .header img {
+            max-width: 48%;
+            max-height: 120px;
+        }
+
+        .demo {
+            background: #fff3cd;
+            text-align: center;
+            padding: 4px;
+            font-weight: bold;
+        }
+
+        .container {
+            flex: 1;
+            padding: 8px 15px 30px;
+            background: rgba(255, 84, 239, .5);
+        }
+
+        .card {
+            max-width: 605px;
+            margin: 0 auto;
+            padding: 22px 7px 10px;
+            text-align: center;
+            border-radius: 26px;
+            background: rgba(255, 255, 255, .8);
+        }
+
+        .avatar {
+            width: 134px;
+            height: 134px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, .5);
+            background: #ddd;
+        }
+
+        h1 {
+            color: maroon;
+            font-size: 24px;
+            font-weight: normal;
+            text-decoration: underline;
+            margin: 18px 0 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 1px 2px;
+        }
+
+        th {
+            width: 31%;
+        }
+
+        .verified {
+            margin: 12px 0 4px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="@Url.Content("~/Content/images/Header1.png")" alt="Payroll Management System">
+        <img src="@Url.Content("~/Content/images/logo.png")" alt="Logo">
+    </div>
+
+
+    <div class="container">
+        <div class="card">
+            <img class="avatar" src="@Url.Content("~/Content/images/photo.jpeg")" alt="Employee photo">
+            <h1>DILEEP KUMAR</h1>
+
+            <table>
+                <tr><th>Emp. Code</th><td>UP7D000854</td></tr>
+                <tr><th>Working Type</th><td>OutSource</td></tr>
+                <tr><th>Father's/Husband's Name</th><td>KOMAL</td></tr>
+                <tr><th>Gender</th><td>M</td></tr>
+                <tr><th>Blood Group</th><td>NA</td></tr>
+                <tr><th>Date of Birth</th><td>05/06/2003</td></tr>
+                <tr><th>Date of Joining</th><td>01/11/2026</td></tr>
+                <tr><th>Designation</th><td>COMPUTER OPERATOR</td></tr>
+                <tr><th>Mobile No.</th><td>7380747042</td></tr>
+                <tr><th>Current Posting</th><td>NOIDA DEPOT</td></tr>
+                <tr><th>Address</th><td> KEKRAHO POST, BHUVANADAD, KAKARAI,DISTRICT – SANT KABIR NAGAR
+                </td></tr>
+            </table>
+
+            <img class="verified" src="@Url.Content("~/Content/images/icons8-verified.gif")" alt="">
+        </div>
+    </div>
+</body>
+</html>
